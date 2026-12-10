@@ -3,7 +3,7 @@
  "package": "slicerator",
  "version": "1.0.0",
  "title": "مكتبة slicerator للغة APL",
- "description": "مكتبة slicerator للغة APL. كلمات عربية للغة APL تلف حزمة slicerator.",
+ "description": "تسلسلات قابلة للتقطيع بتأجيل التحميل بأسماء عربية: الأنابيب والخصائص.",
  "entry": "slicerator_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
